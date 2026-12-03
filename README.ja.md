@@ -179,3 +179,7 @@ CLI で 7 操作（検索 → 詳細 → お気に入り → 戻る → お気�
 - Kotlin の Core は、JSON と非同期のために `kotlinx.serialization` と `kotlinx.coroutines` を使っています。Reflex 自体（ViewModel の基底クラスと Introspection のプロトコル）は第三者の依存を持たないそうです。
 - アプリ内のサーバーには `launch` がなく、`env` は `http` と `weatherCode` だけです。位置情報の許可はアプリでは切り替えられません。
 - Android の実機と、iOS の実機では確認していません。
+
+## ライセンス
+
+[MIT](LICENSE)
