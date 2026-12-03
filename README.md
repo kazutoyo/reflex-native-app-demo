@@ -179,3 +179,7 @@ Neither is core behavior; both are platform wiring and visuals. As in Reflex, be
 - The Kotlin core uses `kotlinx.serialization` and `kotlinx.coroutines` for JSON and async. Reflex itself (the ViewModel base classes and the Introspection protocol) reportedly has no third-party dependencies.
 - The in-app server has no `launch`, and its `env` takes only `http` and `weatherCode`. Location permission cannot be switched in the app.
 - Not tested on physical Android or iOS devices.
+
+## License
+
+[MIT](LICENSE)
